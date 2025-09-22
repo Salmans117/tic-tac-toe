@@ -1,2 +1,2 @@
-# tic-tac-toe
-tic-tac-toe game in Python
+# Web Technology
+Learn basics of web technology i.e.; HTML, CSS, JavaScript
